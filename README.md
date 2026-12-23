@@ -5,7 +5,7 @@ A desktop checkers game I built for my AP Computer Science A final project. The 
 Install a Java Development Kit (JDK), then open a terminal in the folder containing `Runner.java` and run:
 
 ```bash
-javac Runner.java
+javac *.java
 java Runner
 ```
 
