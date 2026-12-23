@@ -1,5 +1,5 @@
 # Java Checkers
-A desktop checkers game I built for my AP Computer Science A final project. The game includes a graphical board, a start menu, an instructions screen, and sound effects for moves and captures.
+A desktop checkers game I built for my AP Computer Science A final project from May to June 2024. The game includes a graphical board, a start menu, an instructions screen, and sound effects for moves and captures.
 
 ## Run locally
 Install a Java Development Kit (JDK), then open a terminal in the folder containing `Runner.java` and run:
